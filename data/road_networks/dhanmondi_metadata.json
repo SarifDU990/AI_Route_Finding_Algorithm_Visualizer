@@ -1,0 +1,32 @@
+{
+  "study_area": "Dhanmondi",
+  "city": "Dhaka",
+  "country": "Bangladesh",
+  "extraction_date": "2026-11-25T01:13:06.462097+00:00",
+  "source": "OpenStreetMap via OSMnx",
+  "center": {
+    "lat": 23.7461,
+    "lon": 90.3742
+  },
+  "statistics": {
+    "total_nodes": 3416,
+    "total_directed_edges": 6961,
+    "parallel_edges_count": 0,
+    "oneway_edges_count": 515,
+    "twoway_edges_count": 6446,
+    "total_road_length_meters": 233346.85,
+    "total_road_length_km": 233.35,
+    "weakly_connected_components": 15,
+    "strongly_connected_components": 107,
+    "largest_scc_nodes": 3081,
+    "largest_scc_edges": 6399,
+    "avg_node_degree": 4.08,
+    "bounding_box": {
+      "south": 23.7308065,
+      "north": 23.7589744,
+      "west": 90.3604511,
+      "east": 90.3912917
+    },
+    "crs": "EPSG:4326 (WGS84)"
+  }
+}
